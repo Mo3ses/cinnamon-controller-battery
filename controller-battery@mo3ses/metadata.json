@@ -1,0 +1,8 @@
+{
+    "uuid": "controller-battery@mo3ses",
+    "name": "Controller Battery",
+    "description": "Shows the battery of 8BitDo controllers (2.4G receiver, DInput mode) in the Cinnamon panel, read straight from hidraw.",
+    "version": "1.0.0",
+    "author": "Mo3ses",
+    "max-instances": "1"
+}

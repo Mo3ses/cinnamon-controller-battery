@@ -1,0 +1,20 @@
+{
+    "show-percent": {
+        "type": "checkbox",
+        "default": true,
+        "description": "Show the percentage next to the icon",
+        "tooltip": "Turn off to show only the controller icon in the panel."
+    },
+    "hide-when-disconnected": {
+        "type": "checkbox",
+        "default": true,
+        "description": "Hide the applet when no controller is connected",
+        "tooltip": "When off, the icon stays in the panel showing that no controller was found."
+    },
+    "icon-name": {
+        "type": "entry",
+        "default": "input-gaming-symbolic",
+        "description": "Icon",
+        "tooltip": "Icon name from the theme (e.g. input-gaming-symbolic)."
+    }
+}
